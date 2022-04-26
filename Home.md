@@ -1,0 +1,1 @@
+The spam filter learns on the dataset and then evaluates the emails based on the information obtained.
